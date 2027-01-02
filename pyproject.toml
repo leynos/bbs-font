@@ -94,3 +94,6 @@ package = true
 requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
+[tool.mutmut]
+source_paths = ["bbs_font/"]
+pytest_add_cli_args_test_selection = ["bbs_font/unittests/"]
